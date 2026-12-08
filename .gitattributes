@@ -1,0 +1,11 @@
+# Normalise line endings: LF in the repository, platform default on checkout
+* text=auto
+
+# Scripts and data must stay LF so they run on Linux/macOS/WSL
+*.sh   text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.json text eol=lf
+.gitignore  text eol=lf
+.gitattributes text eol=lf

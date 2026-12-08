@@ -1,0 +1,79 @@
+WHERE TO PUT YOUR RESUME AND LINKEDIN SCREENSHOT
+================================================
+
+This file tells you exactly where the two personal files go before you submit
+the capstone. Everything else in the project is already complete.
+
+
+1) RESUME PDF
+-------------
+Drop it here:            Portfolio/
+Use this file name:      Resume_Firstname_Lastname.pdf
+
+Full path example (Windows):
+    DeveloperPortfolio\Portfolio\Resume_Firstname_Lastname.pdf
+
+Full path example (Linux/macOS/WSL):
+    DeveloperPortfolio/Portfolio/Resume_Firstname_Lastname.pdf
+
+Why here: the Portfolio folder is the "professional presentation" part of the
+project (Q4), so the resume lives next to the learning roadmap and this note.
+
+Before you add it:
+  [ ] One page, PDF format, under 2 MB.
+  [ ] File name has no spaces, no "final_final" and no date.
+  [ ] Phone number and email are current.
+  [ ] The GitHub and LinkedIn links in it actually work.
+  [ ] It mentions this capstone (Linux, Bash, Python API, Git).
+
+
+2) LINKEDIN SCREENSHOT
+----------------------
+Drop it here:            Screenshots/
+Use this file name:      linkedin_profile.png
+
+Full path example (Windows):
+    DeveloperPortfolio\Screenshots\linkedin_profile.png
+
+Full path example (Linux/macOS/WSL):
+    DeveloperPortfolio/Screenshots/linkedin_profile.png
+
+What to capture:
+  [ ] Your profile page with photo, headline and About section visible.
+  [ ] The Projects or Featured section if it is filled in.
+  [ ] Make sure the browser address bar shows linkedin.com/in/<your-handle>.
+  [ ] Crop out any private messages, notifications or other people's data.
+
+Tip: take the screenshot at 100% zoom on a desktop browser for readability.
+
+
+3) OTHER SCREENSHOTS WORTH ADDING (same folder)
+-----------------------------------------------
+    01_system_info.png     terminal running Linux/system_info.sh
+    02_backup.png          ShellScripts/backup.sh output + archive listing
+    03_sys_monitor.png     ShellScripts/sys_monitor.sh output
+    04_api_fetch.png       python fetch_data.py output
+    05_linkedin_profile.png  (same as above if you prefer numbered names)
+
+PNG or JPG both work. Keep images under ~2 MB each so the repo stays light.
+Do NOT put screenshots inside the Linux/, ShellScripts/ or API/ folders: those
+are graded as code folders and should stay clean.
+
+
+4) PRIVACY CHECK BEFORE YOU PUSH TO GITHUB
+------------------------------------------
+  [ ] Resume has no home address you do not want public.
+  [ ] Screenshots show no email inbox, tokens, API keys or client names.
+  [ ] No .env files, passwords or private keys anywhere in the repo.
+  [ ] system_profile.txt does not expose a private hostname or IP you care about
+      (regenerate it if it does, or remove the "Network interfaces" section).
+
+
+5) FINAL SUBMISSION CHECKLIST
+-----------------------------
+  [ ] Resume PDF is in Portfolio/
+  [ ] LinkedIn screenshot is in Screenshots/
+  [ ] All four technical scripts run without errors on your machine
+  [ ] API/response.json exists
+  [ ] README.md still matches what is actually in the folders
+  [ ] Repository pushed to GitHub and the link is in your submission
